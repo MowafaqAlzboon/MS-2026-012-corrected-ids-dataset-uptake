@@ -1,0 +1,13 @@
+{
+ "LICENSE": "d0bec7f053a699092952618ba49b06af9d8f383252081996725aa58f4e46e55a",
+ "README.md": "aad27c06e735ee78c8cd694f3fac4235f4b025d1271523d3eead524180562d59",
+ "code/uptake.py": "82226b9a684b2cf72ead5f574db2985507707a5b3388b26297198063d9e0678d",
+ "results/raw/openalex_counts_20261220.csv": "d1f623bed86163292c633f15dc462e517cdb4160ad8c5c121ca51a0903be79f4",
+ "results/raw/queries.json": "8ea35c29f1af805d77f6b45dfa5cc413962bf7f4c9dbae8627abebb17cf3a70c",
+ "results/tables/T0_run.json": "2991e14f22d8f4dd2407e004cbaf911de26750d646e66e1bf22b4e83be11eb7a",
+ "results/tables/T0_yearly_counts.csv": "d1f623bed86163292c633f15dc462e517cdb4160ad8c5c121ca51a0903be79f4",
+ "results/tables/T1_shares_by_year.csv": "25093028d360a1dad829ae94ea0e5acbd9f58998cf4d579ae2698838a9f49bae",
+ "results/tables/T2_trends.csv": "96cbf63d899279e6e80268b3ad7e7d26a9f9fc0cb98a90599a6559f95e0c5bee",
+ "results/tables/T3_years_since_correction.csv": "db869d4f0b39439be08127aa507c236695b258abed7daf58d28425dd0ab1c394",
+ "results/tables/T4_cumulative.csv": "0038138eed8eac614f31f0086e1e64de5631db61de5459d898895193defaf037"
+}
